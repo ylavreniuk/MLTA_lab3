@@ -1,0 +1,15 @@
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\Lab12_Variant3.exe
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\graph_variant3.jpg
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\Lab12_Variant3.deps.json
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\Lab12_Variant3.runtimeconfig.json
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\Lab12_Variant3.dll
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\bin\Debug\net6.0-windows\Lab12_Variant3.pdb
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.AssemblyInfoInputs.cache
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.AssemblyInfo.cs
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.csproj.CoreCompileInputs.cache
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.dll
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\refint\Lab12_Variant3.dll
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.pdb
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\Lab12_Variant3.genruntimeconfig.cache
+C:\Users\lavre\OneDrive\Рабочий стол\ВНТУ\3 КУРС\Математична логіка та теорія\lab3\Lab12_Variant3_FINAL_POLISHED\obj\Debug\net6.0-windows\ref\Lab12_Variant3.dll
